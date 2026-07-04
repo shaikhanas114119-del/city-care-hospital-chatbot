@@ -1,0 +1,37 @@
+{
+    "clinicName": "City Care Hospital",
+    "location": "Surat, Gujarat",
+    "address": "Add the clinic's full address here",
+    "phone": "+91 98765 43210",
+    "openingHours": {
+      "mondayToSaturday": "9:00 AM to 7:00 PM",
+      "sunday": "Closed"
+    },
+    "emergency": {
+      "available": true,
+      "message": "Emergency services are available 24/7."
+    },
+    "departments": [
+      "Cardiology",
+      "Neurology",
+      "Orthopedics",
+      "Dermatology"
+    ],
+    "doctors": [
+      {
+        "name": "Dr Amit Shah",
+        "specialization": "Cardiologist",
+        "availability": "Monday to Friday"
+      },
+      {
+        "name": "Dr Priya Patel",
+        "specialization": "Dermatologist",
+        "availability": "Tuesday to Saturday"
+      }
+    ],
+    "appointment": {
+      "phone": "+91 98765 43210",
+      "message": "To book an appointment, call the reception number."
+    },
+    "insurance": "Major health insurance providers are accepted. Please confirm your policy with reception."
+  }
